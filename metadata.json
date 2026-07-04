@@ -1,0 +1,6 @@
+{
+  "name": "Laptop Donation Campaign",
+  "description": "A single-page real-time donation website to help fund a student's first laptop with live goal tracking, comments, and updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

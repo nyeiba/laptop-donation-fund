@@ -1,0 +1,143 @@
+{
+  "entities": {
+    "Campaign": {
+      "title": "Campaign",
+      "description": "The active campaign goal, total collected, and post-purchase details.",
+      "type": "object",
+      "properties": {
+        "totalCollected": {
+          "type": "number",
+          "description": "The total amount of Rupees collected so far."
+        },
+        "goal": {
+          "type": "number",
+          "description": "The fixed donation target (50000)."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "completed"],
+          "description": "Campaign status."
+        },
+        "laptopModel": {
+          "type": "string",
+          "description": "The model of the purchased laptop."
+        },
+        "laptopPrice": {
+          "type": "number",
+          "description": "The final purchase price of the laptop."
+        },
+        "laptopImage": {
+          "type": "string",
+          "description": "The URL of the purchased laptop image."
+        },
+        "thankYouNote": {
+          "type": "string",
+          "description": "A thank you note from Sangmai to all donors."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last updated timestamp."
+        }
+      },
+      "required": ["totalCollected", "goal", "status", "updatedAt"]
+    },
+    "Donation": {
+      "title": "Donation",
+      "description": "A single donation record.",
+      "type": "object",
+      "properties": {
+        "donorName": {
+          "type": "string",
+          "description": "The name of the donor."
+        },
+        "amount": {
+          "type": "number",
+          "description": "The donation amount in Rs."
+        },
+        "message": {
+          "type": "string",
+          "description": "An optional message from the donor."
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp of the donation."
+        }
+      },
+      "required": ["donorName", "amount", "timestamp"]
+    },
+    "Comment": {
+      "title": "Comment",
+      "description": "A comment or word of encouragement.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name of the person posting."
+        },
+        "message": {
+          "type": "string",
+          "description": "The comment body."
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp of the comment."
+        },
+        "isDonor": {
+          "type": "boolean",
+          "description": "Whether this comment is tied to a donation."
+        },
+        "donationAmount": {
+          "type": "number",
+          "description": "The associated donation amount, if any."
+        },
+        "likes": {
+          "type": "number",
+          "description": "Number of likes/reactions on the comment."
+        }
+      },
+      "required": ["name", "message", "timestamp", "isDonor", "likes"]
+    },
+    "Reply": {
+      "title": "Reply",
+      "description": "A reply to a specific comment.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name of the person replying."
+        },
+        "message": {
+          "type": "string",
+          "description": "The reply body."
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp of the reply."
+        }
+      },
+      "required": ["name", "message", "timestamp"]
+    }
+  },
+  "firestore": {
+    "campaign/main": {
+      "schema": "Campaign",
+      "description": "The main campaign configuration and progress doc."
+    },
+    "donations/{donationId}": {
+      "schema": "Donation",
+      "description": "Collection of individual donations."
+    },
+    "comments/{commentId}": {
+      "schema": "Comment",
+      "description": "Collection of visitor and donor comments."
+    },
+    "comments/{commentId}/replies/{replyId}": {
+      "schema": "Reply",
+      "description": "Collection of replies to a specific comment."
+    }
+  }
+}
