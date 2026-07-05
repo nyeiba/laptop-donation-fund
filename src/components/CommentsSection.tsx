@@ -383,7 +383,7 @@ export default function CommentsSection() {
         {comments.length === 0 ? (
           <div className="text-center py-12 text-slate-400 border border-dashed border-slate-100 rounded-2xl" id="no-comments-view">
             <MessageSquare className="w-8 h-8 mx-auto stroke-1 mb-2 text-slate-300" />
-            <p className="text-sm font-medium">No messages yet. Be the first to cheer Nyeiba on!</p>
+            <p className="text-sm font-medium">No messages yet. Be the first to cheer the campaign on!</p>
           </div>
         ) : (
           <AnimatePresence initial={false}>

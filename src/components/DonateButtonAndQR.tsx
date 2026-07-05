@@ -29,8 +29,8 @@ export default function DonateButtonAndQR({ campaign, onSuccess }: DonateButtonA
   const [message, setMessage] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const upiId = campaign.upiId || 'changsangnyeiba@oksbi';
-  const studentName = campaign.studentName || 'Nyeiba';
+  const upiId = campaign.upiId || 'laptopfund@oksbi';
+  const studentName = campaign.studentName || 'Campaign Owner';
 
   // Construct standard UPI payment URI (open amount)
   const upiUrl = `upi://pay?pa=${upiId}&pn=${encodeURIComponent(studentName)}&cu=INR`;
@@ -218,7 +218,7 @@ export default function DonateButtonAndQR({ campaign, onSuccess }: DonateButtonA
                     Record Donation
                   </h3>
                   <p className="text-xs text-slate-500 leading-relaxed">
-                    Enter details to see yourself on the public backers list and trigger Nyeiba's thank-you card!
+                    Enter details to see yourself on the public backers list and trigger the thank-you card!
                   </p>
                 </div>
 

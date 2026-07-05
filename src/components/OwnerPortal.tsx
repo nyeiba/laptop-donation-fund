@@ -51,7 +51,7 @@ export default function OwnerPortal({ campaign, onClose }: OwnerPortalProps) {
     campaign.laptopImages || (campaign.laptopImage ? [campaign.laptopImage] : [])
   );
   const [customUrlInput, setCustomUrlInput] = useState('');
-  const [upiId, setUpiId] = useState(campaign.upiId !== undefined ? campaign.upiId : 'nyeiba@ybl');
+  const [upiId, setUpiId] = useState(campaign.upiId !== undefined ? campaign.upiId : 'laptopfund@ybl');
   const [upiBank, setUpiBank] = useState(campaign.upiBank !== undefined ? campaign.upiBank : 'State Bank... - 9877');
   const [upiQrImage, setUpiQrImage] = useState(campaign.upiQrImage || '');
   const [isUploadingQr, setIsUploadingQr] = useState(false);
@@ -79,10 +79,10 @@ export default function OwnerPortal({ campaign, onClose }: OwnerPortalProps) {
   // New Custom Editable Campaign info states
   const [title, setTitle] = useState(campaign.title ?? "Empowering a Future Web Developer with his First Laptop");
   const [description, setDescription] = useState(campaign.description ?? "I am a college student raising funds to buy my first laptop. A laptop will help me with my studies, learn new skills, and work on future projects. Every contribution, no matter how small, brings me one step closer to achieving this goal. Your support, whether through a donation or by sharing this campaign, truly means a lot. Thank you for being a part of my journey! ❤️");
-  const [studentName, setStudentName] = useState(campaign.studentName ?? "Nyeiba");
+  const [studentName, setStudentName] = useState(campaign.studentName ?? "Campaign Owner");
   const [studentRole, setStudentRole] = useState(campaign.studentRole ?? "Student & Creator");
   const [studentLocation, setStudentLocation] = useState(campaign.studentLocation ?? "Nagaland, India");
-  const [studentEmail, setStudentEmail] = useState(campaign.studentEmail ?? "nyeiba@gmail.com");
+  const [studentEmail, setStudentEmail] = useState(campaign.studentEmail ?? "laptopfund@gmail.com");
   const [studentTag1, setStudentTag1] = useState(campaign.studentTag1 ?? "College Student");
   const [studentTag2, setStudentTag2] = useState(campaign.studentTag2 ?? "Tech Aspirant");
   const [storyTitle, setStoryTitle] = useState(campaign.storyTitle ?? "My Journey & Why I Need Your Help");
@@ -1013,7 +1013,7 @@ export default function OwnerPortal({ campaign, onClose }: OwnerPortalProps) {
                           </label>
                           <input
                             type="email"
-                            placeholder="e.g. nyeiba@gmail.com"
+                            placeholder="e.g. laptopfund@gmail.com"
                             value={studentEmail}
                             onChange={(e) => setStudentEmail(e.target.value)}
                             className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-semibold text-slate-800 focus:outline-hidden"
@@ -1639,7 +1639,7 @@ function ModerationCommentItem({ comment, onDeleteComment }: ModerationCommentIt
     setIsSubmitting(true);
     try {
       await addDoc(collection(db, 'comments', comment.id, 'replies'), {
-        name: 'Nyeiba (Campaign Creator)',
+        name: 'Campaign Owner (Creator)',
         message: replyText.trim(),
         timestamp: serverTimestamp()
       });

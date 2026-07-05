@@ -112,7 +112,7 @@ export async function seedCampaignIfNeeded() {
         totalCollected: 0, // Clean start from zero
         goal: 50000,
         status: 'active',
-        upiId: 'nyeiba@ybl',
+        upiId: 'laptopfund@ybl',
         upiBank: 'State Bank... - 9877',
         updatedAt: serverTimestamp()
       });

@@ -86,14 +86,14 @@ export default function GoalProgressBar({ collected, goal, donorCount, startedDa
   };
 
   const shareOnWhatsApp = () => {
-    const text = `Hey friends! Help Nyeiba get his first laptop for his college studies & programming. Let's contribute to his Rs. 50,000 goal! Check it out here: ${window.location.href}`;
+    const text = `Hey friends! Help support the Laptop Fund Campaign to buy a laptop for college studies & programming. Let's contribute to the Rs. 50,000 goal! Check it out here: ${window.location.href}`;
     window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`, '_blank');
   };
 
   const handleSystemShare = async () => {
     const shareData = {
-      title: 'Laptop Donation for Nyeiba',
-      text: "Help Nyeiba get his first laptop for college studies and programming!",
+      title: 'Laptop Fund Campaign',
+      text: "Help support the purchase of a laptop for learning, programming, and future projects.",
       url: window.location.href,
     };
     
@@ -204,7 +204,7 @@ export default function GoalProgressBar({ collected, goal, donorCount, startedDa
             <>
               <CheckCircle className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
               <p className="text-xs text-slate-300 leading-relaxed">
-                <strong>We did it!</strong> The goal of Rs. 50,000 has been reached. Nyeiba can now acquire his first development laptop. Thank you so much for your generosity! Scroll to see the laptop update!
+                <strong>We did it!</strong> The goal of Rs. 50,000 has been reached. The campaign owner can now acquire their first development laptop. Thank you so much for your generosity! Scroll to see the laptop update!
               </p>
             </>
           ) : (

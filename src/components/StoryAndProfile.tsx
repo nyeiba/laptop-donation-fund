@@ -41,8 +41,8 @@ export default function StoryAndProfile({ campaign, onAvatarClick }: StoryAndPro
     { label: "Preferred Storage", value: campaign.specSSD ?? "512 GB SSD (or the best available within budget)" }
   ];
 
-  const studentName = campaign.studentName ?? "Nyeiba";
-  const studentInitials = studentName.substring(0, 2).toUpperCase() || "NY";
+  const studentName = campaign.studentName ?? "Campaign Owner";
+  const studentInitials = studentName.substring(0, 2).toUpperCase() || "CO";
 
   return (
     <div className="bg-white rounded-3xl border border-slate-100 shadow-xs overflow-hidden" id="story-and-profile">

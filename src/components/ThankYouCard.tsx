@@ -100,7 +100,7 @@ export default function ThankYouCard({ campaign }: ThankYouCardProps) {
             {campaign.thankYouNote && (
               <div className="bg-white/80 border border-emerald-100/70 p-4 rounded-2xl relative" id="thankyou-note-box">
                 <div className="absolute -top-3 left-4 px-2 bg-gradient-to-r from-emerald-50 to-white text-[9px] font-extrabold text-emerald-800 uppercase tracking-wider rounded-md border border-emerald-100/50">
-                  A Message from {campaign.studentName || 'Nyeiba'}
+                  A Message from {campaign.studentName || 'the Campaign Owner'}
                 </div>
                 <p className="text-slate-600 italic text-sm leading-relaxed pt-1 font-sans">
                   "{campaign.thankYouNote}"
