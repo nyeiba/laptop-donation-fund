@@ -115,7 +115,7 @@ export default function DonateButtonAndQR({ campaign, onSuccess }: DonateButtonA
           id="trigger-donation-btn"
         >
           <Heart className="w-5 h-5 fill-white animate-pulse" />
-          <span>Donate to {studentName}'s Campaign</span>
+          <span>Donate to the Laptop Fund</span>
           <ChevronRight className="w-5 h-5 opacity-70 group-hover:translate-x-0.5 transition-transform" />
         </motion.button>
       )}

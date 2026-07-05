@@ -70,7 +70,11 @@ export default function StoryAndProfile({ campaign, onAvatarClick }: StoryAndPro
             </h2>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-500 mt-1" id="profile-meta">
               <span className="flex items-center gap-1"><MapPin className="w-4 h-4 text-slate-400" /> {campaign.studentLocation ?? "Nagaland, India"}</span>
-              <span className="flex items-center gap-1"><Mail className="w-4 h-4 text-slate-400" /> {campaign.studentEmail ?? "nyeiba@gmail.com"}</span>
+              {campaign.studentEmail && campaign.studentEmail.trim() !== "" && (
+                <span className="flex items-center gap-1" id="profile-email-meta">
+                  <Mail className="w-4 h-4 text-slate-400" /> {campaign.studentEmail}
+                </span>
+              )}
             </div>
           </div>
           <div className="flex items-center gap-2" id="profile-badge-group">

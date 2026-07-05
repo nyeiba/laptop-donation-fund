@@ -191,7 +191,7 @@ export default function ThankYouCard({ campaign }: ThankYouCardProps) {
                 Laptop Photo Slot
               </h4>
               <p className="text-[9px] text-slate-400 mt-1.5 leading-relaxed max-w-[160px] mx-auto">
-                {campaign.studentName || 'Nyeiba'} will upload a live photo of his new laptop here once the campaign goal is achieved!
+                A photo of the purchased laptop will be uploaded here once the campaign goal is achieved.
               </p>
               <div className="absolute top-3 left-3 bg-slate-100 text-slate-500 text-[8px] font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider border border-slate-200/50 flex items-center gap-1">
                 <ImageIcon className="w-3 h-3 text-slate-400" /> Photo Pending
@@ -210,17 +210,17 @@ export default function ThankYouCard({ campaign }: ThankYouCardProps) {
               Laptop Purchase & Thank-You Note
             </h3>
             <p className="text-xs text-slate-500 leading-relaxed">
-              Every single donation brings us closer to this milestone! After reaching the goal, the laptop will be purchased, and updates will be posted right here.
+              Every donation brings this campaign closer to its goal. After the laptop is purchased, updates and proof of purchase will be posted here.
             </p>
           </div>
 
           {/* Dashed Thank-You Note Placeholder */}
           <div className="bg-slate-50/40 border border-dashed border-slate-200/80 p-4 rounded-2xl relative" id="placeholder-note-box">
             <div className="absolute -top-3 left-4 px-2 bg-gradient-to-r from-slate-50 to-white text-[9px] font-extrabold text-slate-400 uppercase tracking-wider rounded-md border border-slate-200/40 flex items-center gap-1">
-              <FileText className="w-2.5 h-2.5 text-slate-400" /> {campaign.thankYouNote ? 'Draft Thank-You Note' : 'Live Thank-You Note Slot'}
+              <FileText className="w-2.5 h-2.5 text-slate-400" /> {campaign.thankYouNote ? 'Draft Thank-You Note' : 'Live Thank-You Note'}
             </div>
             <p className="text-slate-500 italic text-xs leading-relaxed pt-1.5 select-none font-sans">
-              {campaign.thankYouNote ? `"${campaign.thankYouNote}"` : `"This space is reserved for a custom message to all donors. Once the laptop is delivered, ${campaign.studentName || 'Nyeiba'} will post a personal note sharing how the laptop is helping his computer science journey!"`}
+              {campaign.thankYouNote ? `"${campaign.thankYouNote}"` : `"This space is reserved for a thank-you message to all donors. After the laptop is delivered, an update will be shared showing how your support is helping with learning, programming, and future projects."`}
             </p>
           </div>
 

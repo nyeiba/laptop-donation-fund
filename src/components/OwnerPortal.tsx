@@ -1009,13 +1009,13 @@ export default function OwnerPortal({ campaign, onClose }: OwnerPortalProps) {
                         </div>
                         <div className="space-y-1">
                           <label htmlFor="student-email-input" className="text-xs font-semibold text-slate-500 flex items-center gap-1 cursor-pointer">
-                            <Mail className="w-3.5 h-3.5 text-slate-400" /> Contact Email
+                            <Mail className="w-3.5 h-3.5 text-slate-400" /> Contact Email (Optional)
                           </label>
                           <input
                             type="email"
+                            placeholder="e.g. nyeiba@gmail.com"
                             value={studentEmail}
                             onChange={(e) => setStudentEmail(e.target.value)}
-                            required
                             className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-semibold text-slate-800 focus:outline-hidden"
                             id="student-email-input"
                           />

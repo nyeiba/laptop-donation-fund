@@ -295,7 +295,7 @@ export default function App() {
       <footer className="border-t border-slate-100 py-8 bg-white mt-12" id="campaign-footer-container">
         <div className="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-slate-400 text-xs" id="footer-body">
           <p id="footer-copyright">
-            © 2026 Laptop Donation Campaign for Nyeiba. Thank you for supporting my education and future.
+            © 2026 Laptop Donation Campaign. Thank you for supporting my education and future.
           </p>
           <div className="flex items-center gap-4" id="footer-links">
             <span className="flex items-center gap-1"><Heart className="w-3.5 h-3.5 text-rose-500 fill-rose-500" /> Made with Care</span>
