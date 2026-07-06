@@ -1,6 +1,6 @@
 {
-  "name": "Laptop Fund Campaign",
-  "description": "Help support the purchase of a laptop for learning, programming, and future projects.",
+  "name": "Laptop Donation Campaign",
+  "description": "Help support the Laptop Donation Campaign to raise ₹50,000 for a laptop for college studies and programming.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
