@@ -40,7 +40,7 @@ export default function GoalProgressBar({ collected, goal, donorCount, startedDa
   const isCompleted = collected >= goal;
 
   const handleCopyLink = () => {
-    const text = window.location.href;
+    const text = 'https://laptop-donation-fund.vercel.app/';
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text)
@@ -86,7 +86,7 @@ export default function GoalProgressBar({ collected, goal, donorCount, startedDa
   };
 
   const shareOnWhatsApp = () => {
-    const text = `Hey friends! Help support the Laptop Fund Campaign to buy a laptop for college studies & programming. Let's contribute to the Rs. 50,000 goal! Check it out here: ${window.location.href}`;
+    const text = `Hey friends! Help support the Laptop Fund Campaign to buy a laptop for college studies & programming. Let's contribute to the Rs. 50,000 goal! Check it out here: https://laptop-donation-fund.vercel.app/`;
     window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`, '_blank');
   };
 
@@ -94,7 +94,7 @@ export default function GoalProgressBar({ collected, goal, donorCount, startedDa
     const shareData = {
       title: 'Laptop Fund Campaign',
       text: "Help support the purchase of a laptop for learning, programming, and future projects.",
-      url: window.location.href,
+      url: 'https://laptop-donation-fund.vercel.app/',
     };
     
     if (navigator.share) {
